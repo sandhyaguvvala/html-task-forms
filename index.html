@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h2>User Registration Form</h2>
+
+<form action="https://example.com/register" method="post">
+
+    <label for="fname">First Name:</label>
+    <input type="text"
+           id="fname"
+           name="first_name"
+           value="Sandhya"
+           autofocus
+           required>
+
+    <br><br>
+
+    <label for="lname">Last Name:</label>
+    <input type="text"
+           id="lname"
+           name="last_name"
+           required>
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email"
+           id="email"
+           name="email"
+           required>
+
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password"
+           id="password"
+           name="password"
+           minlength="8"
+           required>
+
+    <br><br>
+
+    <input type="submit" value="Register">
+
+    <input type="submit"
+           value="Register as Admin"
+           formaction="https://example.com/admin-register">
+
+</form>
+
+</body>
+</html>
